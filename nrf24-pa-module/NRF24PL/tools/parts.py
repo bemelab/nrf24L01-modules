@@ -14,7 +14,7 @@ PROJECT = "NRF24PL"
 TITLE = "nRF24L01+ PA/LNA + seramik LPF modulu 19x34 mm"
 REV = "A"
 DATE = "2026-10-27"
-COMPANY = "Elfatek"
+COMPANY = "BEMELAB"
 
 BOARD_W = 19.0
 BOARD_H = 34.0

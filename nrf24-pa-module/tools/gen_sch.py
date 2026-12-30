@@ -393,7 +393,7 @@ def build():
                 '\t(generator_version "9.0")\n' + rfx_symbol() + "\n)\n")
     with open(os.path.join(OUT, "sym-lib-table"), "w", encoding="utf8", newline="\n") as f:
         f.write('(sym_lib_table\n\t(version 7)\n\t(lib (name "elf_rf")(type "KiCad")'
-                '(uri "${KIPRJMOD}/elf_rf.kicad_sym")(options "")(descr "Elfatek RF parcalari"))\n)\n')
+                '(uri "${KIPRJMOD}/elf_rf.kicad_sym")(options "")(descr "BEMELAB RF parcalari"))\n)\n')
     print("sch ok:", len(PARTS), "parca")
 
 
