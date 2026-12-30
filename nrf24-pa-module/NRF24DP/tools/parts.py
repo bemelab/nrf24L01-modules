@@ -14,7 +14,7 @@ PROJECT = "NRF24DP"
 TITLE = "nRF24L01+ PA/LNA modul, hazir balun-filtre + LPF + AMS1117-3.3, 19x31.75 mm"
 REV = "A"
 DATE = "2026-10-27"
-COMPANY = "Elfatek"
+COMPANY = "BEMELAB"
 
 BOARD_W = 19.0
 BOARD_H = 31.75

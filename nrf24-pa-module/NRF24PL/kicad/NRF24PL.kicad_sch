@@ -8,7 +8,7 @@
 		(title "nRF24L01+ PA/LNA + seramik LPF modulu 19x34 mm")
 		(date "2026-10-27")
 		(rev "A")
-		(company "Elfatek")
+		(company "BEMELAB")
 		(comment 1 "nRF24L01+ + RFX2401C PA/LNA + seramik LPF, chip anten + U.FL secenekli")
 		(comment 2 "Uretec: tools/gen_sch.py (parts.py) - elle duzenlemeyin, kaynagi degistirin")
 	)

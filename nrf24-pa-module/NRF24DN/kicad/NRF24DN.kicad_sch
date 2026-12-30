@@ -8,7 +8,7 @@
 		(title "nRF24L01+ minimal modul, hazir balun-filtre + AMS1117-3.3, 19x26 mm")
 		(date "2026-10-27")
 		(rev "A")
-		(company "Elfatek")
+		(company "BEMELAB")
 		(comment 1 "nRF24L01+ + Johanson 2450BM14 balun-filtre + chip anten, AMS1117-3.3 besleme")
 		(comment 2 "Uretec: tools/gen_sch.py (parts.py) - elle duzenlemeyin, kaynagi degistirin")
 	)

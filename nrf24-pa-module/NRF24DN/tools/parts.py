@@ -14,7 +14,7 @@ PROJECT = "NRF24DN"
 TITLE = "nRF24L01+ minimal modul, hazir balun-filtre + AMS1117-3.3, 19x26 mm"
 REV = "A"
 DATE = "2026-10-27"
-COMPANY = "Elfatek"
+COMPANY = "BEMELAB"
 
 BOARD_W = 19.0
 BOARD_H = 26.0
