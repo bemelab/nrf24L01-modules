@@ -1,11 +1,11 @@
-# nRF24L01+ modülleri — Elfatek
+# nRF24L01+ modules
 
-nRF24L01+ tabanlı RF modül tasarımları. Her proje kendi klasöründe, kendi README'si ve tasarım notlarıyla durur.
+RF module designs based on the nRF24L01+. Each project has its own folder, with its own README and design notes.
 
-| Proje | Klasör | İçerik |
+| Project | Folder | Contents |
 |---|---|---|
-| **nRF24L01+ PA/LNA modülleri** | [`nrf24-pa-module/`](nrf24-pa-module) | 19 mm genişlikte, standart 2×4 pin dizilimli kartlar: NRF24PA, NRF24PL (RFX2401C PA/LNA), NRF24DN (PA'sız), NRF24DP (PA'lı, regülatörlü) |
+| **nRF24L01+ PA/LNA modules** | [`nrf24-pa-module/`](nrf24-pa-module) | 19 mm wide boards with the standard 2×4 pinout: NRF24PA, NRF24PL (RFX2401C PA/LNA), NRF24DN (without PA), NRF24DP (with PA and regulator) |
 
 ![3D renders of the four boards: NRF24PA, NRF24PL, NRF24DN and NRF24DP](nrf24-pa-module/docs/boards.png)
 
-Tasarımlar KiCad 9 ile, tablolardan Python betikleriyle üretilir. **Kartlar henüz test edilmedi.**
+The designs are generated from tables by Python scripts, for KiCad 9. **The boards have not been tested yet.**
