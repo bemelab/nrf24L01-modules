@@ -3,6 +3,8 @@
 19 × 34 mm, 4 katmanlı, standart nRF24L01 2×4 pin dizilimli nRF24L01+ + RFX2401C PA/LNA modülleri.
 Chip anten (Johanson 2450AT18A100E) ya da U.FL, montajda 0 Ω ile seçilir.
 
+![3D renders of the four boards: NRF24PA, NRF24PL, NRF24DN and NRF24DP](docs/boards.png)
+
 | Kart | Klasör | Harmonik filtre |
 |---|---|---|
 | **NRF24PA** rev A | kök (`docs/`, `kicad/`, `tools/`, `uretim/`) | Ayrık pi LC (C15–C19, L4, L5) |
